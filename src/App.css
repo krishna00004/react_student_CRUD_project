@@ -1,0 +1,19 @@
+.crud-css{
+  width: 100%;
+  border-collapse:collapse;
+}
+
+.crud-css tr{
+  text-align: center;
+}
+tr:nth-last-child(even){
+  background:#ddd;
+}  
+
+.crud-css td{
+  padding:0;
+}
+.crud-css th{
+  background: rgb(255, 196, 0);
+  padding: 20px;
+}
